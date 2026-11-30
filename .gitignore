@@ -1,0 +1,11 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local backups and secrets
+*.bak
+*.tmp
+.env
+.env.*
